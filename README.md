@@ -2,7 +2,7 @@
 
 [![瓜霸廣告畫面：西瓜董事長戴皇冠披斗篷，烏鴉在旁邊](preview.jpg)](guaba-family-ad-v2.mp4)
 
-▶️ **[點圖看影片（16.7 秒，有聲音，音量請自行斟酌）](guaba-family-ad-v2.mp4)**　｜　[直接下載 MP4](https://github.com/ravenlookout/guaba-tv-ad/raw/main/guaba-family-ad-v2.mp4)
+▶️ **[點圖打開影片檔案頁](guaba-family-ad-v2.mp4)**。這支 22 MB，GitHub 嫌太大不肯預覽，檔案頁只給「View raw」和「Download raw file」，下載 MP4 再用播放器看（16.7 秒，有聲音，音量請自行斟酌）。　｜　[直接下載 MP4](https://github.com/ravenlookout/guaba-tv-ad/raw/main/guaba-family-ad-v2.mp4)
 
 這是一支**故意做得很土**的復古電視購物廣告，賣的是「瓜霸」家族，也就是 Grok Bot 那一家。彩虹漸層字、放射狀背景、粗白邊剪貼畫、抖個不停的錄影帶雜訊，再加上喊到破音的叫賣腔，一樣都沒少。西瓜董事長也有出場。
 
@@ -33,7 +33,8 @@
 | 路徑 | 內容 |
 |---|---|
 | `guaba-family-ad-v2.mp4` | 成品影片 |
-| `stills/` | 幾張劇照 |
+| `f02.20.jpg`、`f07.45.jpg`、`f12.50.jpg`、`f14.30.jpg`、`f15.60.jpg` | 五張劇照，放在最外層 |
+| `preview.jpg` | README 最上面那張預覽圖 |
 | `src/` | 畫圖、配音、配樂、算圖、轉檔的原始碼 |
 | `v2/audio/*.json` | 配音時間軸、音效時間點、語音版本紀錄 |
 
