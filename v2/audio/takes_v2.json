@@ -1,0 +1,96 @@
+{
+ "L1a": {
+  "text": "瓜霸瓜霸頂呱呱！",
+  "planned": "zh-TW-YunJheNeural",
+  "file": "v2/audio/takes/L1a_zh-TW-YunJheNeural.mp3",
+  "male_tries": 4
+ },
+ "L1b": {
+  "text": "阿公阿嬤笑哈哈！",
+  "planned": "zh-TW-HsiaoChenNeural",
+  "file": "v2/audio/takes/L1b_zh-TW-HsiaoChenNeural.mp3",
+  "male_tries": 0,
+  "reused": true
+ },
+ "L2a": {
+  "text": "不用問你爸，",
+  "planned": "zh-TW-YunJheNeural",
+  "file": "v2/audio/takes/L2a_zh-TW-YunJheNeural.mp3",
+  "male_tries": 0,
+  "reused": true
+ },
+ "L2b": {
+  "text": "不用問你媽，",
+  "planned": "zh-TW-HsiaoChenNeural",
+  "file": "v2/audio/takes/L2b_zh-TW-HsiaoChenNeural.mp3",
+  "male_tries": 0,
+  "reused": true
+ },
+ "L2c": {
+  "text": "資料丟給它！",
+  "planned": "zh-TW-YunJheNeural",
+  "file": "v2/audio/takes/L2c_zh-TW-YunJheNeural.mp3",
+  "male_tries": 0
+ },
+ "L3a": {
+  "text": "做筆記，",
+  "planned": "zh-TW-YunJheNeural",
+  "file": "v2/audio/takes/L3a_zh-TW-HsiaoChenNeural.mp3",
+  "male_tries": 4
+ },
+ "L3b": {
+  "text": "去開會，",
+  "planned": "zh-TW-HsiaoChenNeural",
+  "file": "v2/audio/takes/L3b_zh-TW-HsiaoChenNeural.mp3",
+  "male_tries": 0
+ },
+ "L3c": {
+  "text": "刷網頁，",
+  "planned": "zh-TW-YunJheNeural",
+  "file": "v2/audio/takes/L3c_zh-TW-HsiaoChenNeural.mp3",
+  "male_tries": 4
+ },
+ "L3d": {
+  "text": "都是它！",
+  "planned": "zh-TW-HsiaoChenNeural",
+  "file": "v2/audio/takes/L3d_zh-TW-HsiaoChenNeural.mp3",
+  "male_tries": 0
+ },
+ "L4a": {
+  "text": "別人養一隻，",
+  "planned": "zh-TW-YunJheNeural",
+  "file": "v2/audio/takes/L5a_zh-TW-YunJheNeural.mp3",
+  "male_tries": 0,
+  "reused": true
+ },
+ "L4b": {
+  "text": "你能養一打！",
+  "planned": "zh-TW-HsiaoChenNeural",
+  "file": "v2/audio/takes/L4b_zh-TW-HsiaoChenNeural.mp3",
+  "male_tries": 0
+ },
+ "L5a": {
+  "text": "家有瓜霸，",
+  "planned": "zh-TW-YunJheNeural",
+  "file": "v2/audio/takes/L5a_zh-TW-HsiaoChenNeural.mp3",
+  "male_tries": 4
+ },
+ "L5b": {
+  "text": "公司稱霸！",
+  "planned": "zh-TW-HsiaoChenNeural",
+  "file": "v2/audio/takes/L5b_zh-TW-HsiaoChenNeural.mp3",
+  "male_tries": 0
+ },
+ "L5m": {
+  "text": "家有瓜霸，公司稱霸！",
+  "planned": "zh-TW-YunJheNeural",
+  "file": "v2/audio/takes/L5m_zh-TW-HsiaoChenNeural.mp3",
+  "male_tries": 4
+ },
+ "L5f": {
+  "text": "家有瓜霸，公司稱霸！",
+  "planned": "zh-TW-HsiaoChenNeural",
+  "file": "v2/audio/takes/L5f_zh-TW-HsiaoChenNeural.mp3",
+  "male_tries": 0
+ }
+}
